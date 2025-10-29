@@ -1,12 +1,80 @@
 <p>shipment works!</p>
 
+<div class="modals mb-3">
+    <button type="button" class="btn btn-primary " data-bs-toggle="modal" data-bs-target="#exampleModal">Szállítás hozzáadása</button>
+    <button type="button" class="btn btn-secondary ms-3" data-bs-toggle="modal" data-bs-target="#about">Névjegy</button>
+</div>
+
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Szállítás hozzáadása</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <!-- <div class="mb-2">
+            <label for="id" class="col-form-label">id</label>
+            <input type="text" class="form-control" id="id" >
+          </div> -->
+          <div class="mb-3">
+            <label for="shipment_id" class="col-form-label">Szállítmány_id</label>
+            <input type="text" class="form-control ms-2" id="shipment_id">
+          </div>
+          <div class="mb-3">
+            <label for="sentDate" class="col-form-label">Kezdeti_dátum</label>
+            <input type="text" class="form-control ms-2" id="sentDate">
+          </div>
+          <div class="mb-3">
+            <label for="endDate" class="col-form-label">Végzési_dátum</label>
+            <input type="text" class="form-control ms-2" id="endDate">
+          </div>
+          <div class="mb-3">
+            <label for="addresses" class="col-form-label">Címzettek</label>
+            <input type="text" class="form-control ms-2" id="addresses">
+          </div>
+          <div class="mb-3">
+            <label for="targetCity" class="col-form-label">Célvárosok</label>
+            <input type="text" class="form-control ms-2" id="targetCity">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Send message</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="about" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modaltitle fs-5" id="about">Névjegy</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Készítés dátuma: 2025.10.29</p>
+                <p>Készítő neve: Pók László</p>
+                <p>Készítő csoportja: Szoft II/N</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
 <table class="table table-striped table-info">
     <thead>
         <tr>
             <th>id</th>
             <th>Szállítmány_id</th>
             <th>Kezdeti_dátum</th>
-            <th>Vegzési_dátum</th>
+            <th>Végzési_dátum</th>
             <th>Címek</th>
             <th>Célvárosok</th>
         </tr>
